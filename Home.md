@@ -69,7 +69,7 @@ http://csweb01.csueastbay.edu/~ui2675/CS%20401/Project1JavaDoc/com/company/packa
 data.txt
 ![database](images/WI1a.png)
 output
-![output](images/WIb.png)
+![output](images/WI1b.png)
 
 ### Work Instance 2
 add entry
