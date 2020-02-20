@@ -85,8 +85,10 @@ find entry
 ![find entry](images/WI4.png)
 
 ## Commit History
-
+commit
 ![Commit History](images/commits.png)
+code tree
+![code tree](images/codetree.png)
 
 ## Project Demo (Youtube)
 
